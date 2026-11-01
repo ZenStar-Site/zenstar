@@ -3,72 +3,166 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - ZenStar Territory</title>
+    <title>Privacy Policy &amp; Terms and Conditions - ZenStar Territory</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             line-height: 1.6;
             color: #333;
-            max-width: 800px;
+            max-width: 840px;
             margin: 0 auto;
             padding: 20px;
             background-color: #f9fbfd;
         }
-        h1, h2, h3 { color: #1a365d; }
-        h1 { border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; }
-        .container { background: #ffffff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
-        a { color: #3182ce; text-decoration: none; }
-        a:hover { text-decoration: underline; }
+        h1, h2, h3 {
+            color: #1a365d;
+        }
+        h1 {
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 10px;
+            margin-top: 28px;
+        }
+        h1:first-of-type {
+            margin-top: 0;
+        }
+        .container {
+            background: #ffffff;
+            padding: 32px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+        .nav-links {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 24px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .nav-links a {
+            font-weight: 600;
+            padding: 6px 14px;
+            border-radius: 6px;
+            background: #edf2f7;
+            color: #2b6cb0;
+        }
+        .divider {
+            margin: 44px 0;
+            border: 0;
+            border-top: 2px dashed #cbd5e0;
+        }
+        a {
+            color: #3182ce;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Privacy Policy for ZenStar Territory</h1>
-        <p><strong>Last updated:</strong> October 27, 2026</p>
+        <div class="nav-links">
+            <a href="#privacy-policy">Privacy Policy</a>
+            <a href="#terms-and-conditions">Terms &amp; Conditions</a>
+        </div>
+
+        <h1 id="privacy-policy">Privacy Policy for ZenStar Territory</h1>
+        <p><strong>Last updated:</strong> November 1, 2026</p>
         
         <p>This Privacy Policy describes how <strong>ZenStar Territory</strong> ("we", "us", or "our") collects, uses, and discloses your information when you use our mobile application (the "App").</p>
 
         <h2>1. Information We Collect</h2>
         <h3>A. Personal Data Provided by You</h3>
-        <p><strong>Account Information:</strong> If you choose to sign in via Google Sign-In, we collect basic account information such as your name, email address, and profile picture identifier to manage cloud sync, authentication, and restore your game progress across devices.</p>
-
-        <h3>B. Automatically Collected Information & Identifiers</h3>
         <ul>
-            <li><strong>Device Identifiers & Telemetry:</strong> We and our third-party service providers (such as Google Mobile Ads / AdMob and Firebase) may collect unique device identifiers (e.g., Google Advertising ID), IP addresses, operating system version, device model, and performance metrics to deliver ads, prevent fraud, and maintain app stability.</li>
-            <li><strong>In-App Purchase & Transaction Data:</strong> When you make in-app purchases (e.g., hint packs or ad-free upgrades), transactions are processed securely through Google Play Billing. We do not store or receive your credit card details.</li>
+            <li><strong>Account Information:</strong> If you choose to sign in via Google Sign-In, we collect basic account information such as your name, email address, and profile picture identifier to manage cloud sync, authentication, and restore your game progress across devices.</li>
+            <li><strong>Public Profile &amp; Leaderboard Data:</strong> To participate in All-Time Highest Level Leaderboards, 30-Player Weekly Tournament Cohorts, and Daily Challenge "Time to Beat" records, your chosen in-game display name, selected avatar emoji, highest level reached, weekly tournament points, and fastest Daily Challenge completion times are stored in Firebase Cloud Firestore and displayed to other players in your leaderboard views.</li>
         </ul>
 
-        <h3>C. Game Progress & Local Data</h3>
-        <p><strong>Saved Game Data:</strong> Your puzzle progress, completed levels, and settings are stored locally on your device and, if signed in, synchronized with Firebase Cloud Firestore.</p>
+        <h3>B. Automatically Collected Information &amp; Identifiers</h3>
+        <ul>
+            <li><strong>Device Identifiers &amp; Telemetry:</strong> We and our third-party service providers (such as Google Mobile Ads / AdMob and Firebase) may collect unique device identifiers (e.g., Google Advertising ID), IP addresses, operating system version, device model, and performance metrics to deliver ads, prevent fraud, and maintain app stability.</li>
+            <li><strong>In-App Purchase &amp; Transaction Data:</strong> When you make in-app purchases (e.g., hint packs or ad-free upgrades), transactions are processed securely through Google Play Billing. We do not store or receive your credit card details.</li>
+        </ul>
+
+        <h3>C. Game Progress, Local Data &amp; Device Sensors</h3>
+        <ul>
+            <li><strong>Saved Game Data:</strong> Your puzzle progress, completed levels, active mid-level count-up timers, daily solving streaks, 30-day solving time trends, unlocked crystal skins, and unlocked avatars/rewards are stored locally on your device and, if signed in, synchronized with Firebase Cloud Firestore.</li>
+            <li><strong>Device Motion Sensors (Gyroscope):</strong> The App uses your device's built-in gyroscope sensor solely in real time on your device to gently animate floating background bubbles when you tilt your phone. Gyroscope sensor readings are processed locally in memory and are never recorded, stored, or transmitted off your device.</li>
+        </ul>
 
         <h2>2. How We Use Your Information</h2>
         <ul>
-            <li><strong>Game Functionality:</strong> To provide, maintain, and save your game state and puzzle progress.</li>
-            <li><strong>In-App Purchases:</strong> To fulfill purchases (e.g., removing ads, delivering purchased hints) through Google Play Billing.</li>
-            <li><strong>Advertising & Ads Personalization:</strong> To serve advertisements (including banner and rewarded video ads) via Google AdMob and manage privacy consent via Google's User Messaging Platform (UMP).</li>
-            <li><strong>Security & Fraud Prevention:</strong> To protect against unauthorized access, cheating, or abusive traffic.</li>
+            <li><strong>Game Functionality &amp; Cloud Sync:</strong> To provide, maintain, and synchronize your game state, puzzle progress, level timers, 30-day solving time trends, daily streaks, and unlocked cosmetics across devices.</li>
+            <li><strong>Leaderboards &amp; Competitions:</strong> To calculate rankings and display player standings in All-Time Leaderboards, 30-Player Weekly Tournament Cohorts, and Daily Challenge "Time to Beat" records, and to award weekly and monthly rewards.</li>
+            <li><strong>In-App Purchases:</strong> To fulfill purchases (e.g., removing ads, delivering purchased hints/life packs) through Google Play Billing.</li>
+            <li><strong>Advertising &amp; Ads Personalization:</strong> To serve advertisements (including banner and rewarded video ads) via Google AdMob and manage privacy consent via Google's User Messaging Platform (UMP).</li>
+            <li><strong>Security &amp; Fraud Prevention:</strong> To protect against unauthorized access, cheating, leaderboard manipulation, or abusive traffic.</li>
         </ul>
 
-        <h2>3. Third-Party Services & SDKs</h2>
+        <h2>3. Third-Party Services &amp; SDKs</h2>
         <p>Our App integrates services provided by third parties that may collect information sent by your device:</p>
         <ol>
-            <li><strong>Google Play Services / Google Play Billing:</strong> Used for core Android capabilities and processing in-app purchases. <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
-            <li><strong>Google AdMob & User Messaging Platform (UMP):</strong> Used to serve advertisements and manage user consent settings. <a href="https://policies.google.com/technologies/ads" target="_blank">Google Advertising Policy</a></li>
-            <li><strong>Firebase (Authentication & Firestore):</strong> Used for cloud save synchronization and security verification. <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a></li>
+            <li><strong>Google Play Services / Google Play Billing / Google Credential Manager:</strong> Used for core Android capabilities, Google Sign-In authentication, and processing in-app purchases. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+            <li><strong>Google AdMob &amp; User Messaging Platform (UMP):</strong> Used to serve advertisements and manage user consent settings. <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Policy</a></li>
+            <li><strong>Firebase (Authentication &amp; Cloud Firestore):</strong> Used for cloud save synchronization, leaderboards, and security verification. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a></li>
         </ol>
 
         <h2>4. Children's Privacy</h2>
         <p>ZenStar Territory is designed for general audiences and does not knowingly collect personal information from children under the age of 13 (or 16 in certain jurisdictions). If you believe a child has provided us with personal information without parental consent, please contact us so we can promptly delete such information.</p>
 
-        <h2>5. Your Data Rights & Choices</h2>
+        <h2>5. Your Data Rights &amp; Choices</h2>
         <ul>
-            <li><strong>Ad Choices & Consent:</strong> You can adjust your consent choices at any time through in-game settings or your device's privacy settings.</li>
-            <li><strong>Account & Data Deletion:</strong> You can request account deletion or data deletion at any time by contacting us at the email provided below.</li>
+            <li><strong>Ad Choices &amp; Consent:</strong> You can adjust your consent choices at any time through in-game settings ("Privacy &amp; Ad Consent") or your device's privacy settings.</li>
+            <li><strong>Account &amp; Data Deletion:</strong> You can sign out at any time from the Settings tab, or request complete account deletion and cloud data deletion by contacting us at the email provided below.</li>
         </ul>
 
         <h2>6. Contact Us</h2>
         <p>If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us at:</p>
         <p><strong>Email:</strong> <a href="mailto:mtshaner@gmail.com">mtshaner@gmail.com</a><br>
+        <strong>App Name:</strong> ZenStar Territory</p>
+
+        <hr class="divider">
+
+        <h1 id="terms-and-conditions">Terms &amp; Conditions for ZenStar Territory</h1>
+        <p><strong>Last updated:</strong> November 1, 2026</p>
+
+        <h2>1. Acceptance of Terms</h2>
+        <p>By downloading, installing, or playing <strong>ZenStar Territory</strong> ("the App"), you agree to be bound by these Terms &amp; Conditions and our Privacy Policy. If you do not agree to these Terms, please do not use the App.</p>
+
+        <h2>2. License &amp; Intellectual Property</h2>
+        <p>We grant you a personal, non-exclusive, non-transferable, revocable, limited license to use the App on compatible Android and desktop/touchscreen devices for your personal, non-commercial entertainment. All puzzle generators, visual assets, crystal skin designs, audio effects, UI layouts, and source code remain the exclusive intellectual property of ZenStar Territory.</p>
+
+        <h2>3. User Accounts, Display Names &amp; Leaderboards</h2>
+        <ul>
+            <li><strong>Google Sign-In:</strong> You may play ZenStar Territory as a local guest or sign in with Google to back up your progress to the cloud and compete in global leaderboards.</li>
+            <li><strong>Display Names:</strong> You may customize your in-game display name. Display names must be unique and must not contain offensive, defamatory, or inappropriate language. We reserve the right to reset or rename inappropriate display names.</li>
+            <li><strong>Fair Play on Leaderboards:</strong> Automated scripts, memory editors, timer tampering, or exploits used to falsify solving times, level progression, or weekly points are strictly prohibited and may result in removal from the All-Time and Weekly Cohort Leaderboards.</li>
+        </ul>
+
+        <h2>4. In-App Purchases &amp; Virtual Items</h2>
+        <ul>
+            <li><strong>Virtual Goods:</strong> The App offers optional in-app purchases via Google Play Billing, including Life/Hint Packs and an Ad-Free Upgrade, as well as earnable virtual cosmetics (Crystal Skins, Weekly Winner Avatars, and Monthly Challenge Badges).</li>
+            <li><strong>No Monetary Value:</strong> Virtual items, hints, avatars, and crystal skins are licensed to you for use within the App only. They have no real-world monetary value and cannot be redeemed, transferred, or sold for cash.</li>
+            <li><strong>Billing &amp; Refunds:</strong> All payment transactions are processed by Google Play Billing and are subject to Google Play's refund policies.</li>
+        </ul>
+
+        <h2>5. Streaks, Tournaments &amp; Seasonal Rewards</h2>
+        <ul>
+            <li><strong>Weekly Tournaments:</strong> Weekly Leaderboard rewards (Special Edition Avatars) are awarded exclusively to players who finish in 1st place in their cohort (up to 30 players) at the official conclusion of the weekly tournament season.</li>
+            <li><strong>Monthly Daily Challenges:</strong> Completing every Daily Challenge within a calendar month unlocks that month's unique, non-repeating reward badge.</li>
+            <li><strong>Daily Solving Streaks:</strong> Solving at least one puzzle per day maintains your daily streak and unlocks aesthetic Crystal Skins at designated multi-day streak milestones.</li>
+        </ul>
+
+        <h2>6. Advertisements</h2>
+        <p>Unless you purchase the Ad-Free Upgrade, the App displays banner ads and optional rewarded video ads served via Google AdMob. By using the App, you consent to receive such advertisements in accordance with your preferences configured in the User Messaging Platform (UMP).</p>
+
+        <h2>7. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+        <p>The App is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, either express or implied. While we strive to maintain reliable local and cloud synchronization, we are not liable for any temporary service interruptions, data loss on unauthenticated guest devices, or indirect damages arising from your use of the App.</p>
+
+        <h2>8. Changes to These Terms &amp; Contact Info</h2>
+        <p>We may update these Terms &amp; Conditions from time to time to reflect new features or legal requirements. Continued use of the App constitutes acceptance of the revised Terms.</p>
+        <p>For support, billing inquiries, or legal questions, contact us at:<br>
+        <strong>Email:</strong> <a href="mailto:mtshaner@gmail.com">mtshaner@gmail.com</a><br>
         <strong>App Name:</strong> ZenStar Territory</p>
     </div>
 </body>
